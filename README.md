@@ -100,17 +100,11 @@ npm run dev
 
 ## Known limitations / what's not implemented
 
-- **Voice pipeline (bonus)**: not implemented in this version. The chat
-  transport is text-only; the agent loop itself is voice-agnostic, so it
-  could be wired to OpenAI's Realtime API or a Web Speech
-  API browser fallback without changing `lib/agent.ts` or `lib/tools.ts`.
-- **Persistence**: logs and conversations reset when the server restarts —
-  in-memory only, by design for this scope.
-- **Auth**: the admin dashboard is not access-controlled — add auth before
-  deploying anywhere real.
-- **Single order per customer** in the mock data, to keep 15 profiles easy
-  to reason about in a demo; `get_order_details` is written to generalize
-  to multiple orders per customer.
+- **Voice pipeline (bonus)**: implemented using the browser's built-in Web
+  Speech API (`SpeechRecognition` for mic input, `speechSynthesis` for
+  spoken replies) — no external voice service needed. Works in Chrome/Edge;
+  falls back to text-only automatically in unsupported browsers. See the
+  mic button in `components/ChatWindow.tsx`.
 
 ## Tech stack
 
