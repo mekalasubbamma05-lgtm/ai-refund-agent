@@ -1,0 +1,304 @@
+[
+  {
+    "customerId": "CUST-1001",
+    "name": "Ananya Rao",
+    "email": "ananya.rao@example.com",
+    "membershipTier": "standard",
+    "refundsLast90Days": 0,
+    "orders": [
+      {
+        "orderId": "ORD-8841",
+        "itemName": "Wireless Mechanical Keyboard",
+        "category": "electronics",
+        "orderTotal": 4999,
+        "currency": "INR",
+        "orderDate": "2026-07-20",
+        "deliveryDate": "2026-07-24",
+        "deliveryStatus": "delivered",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1002",
+    "name": "Rohit Verma",
+    "email": "rohit.verma@example.com",
+    "membershipTier": "standard",
+    "refundsLast90Days": 1,
+    "orders": [
+      {
+        "orderId": "ORD-8842",
+        "itemName": "Running Shoes (Size 9)",
+        "category": "apparel",
+        "orderTotal": 2799,
+        "currency": "INR",
+        "orderDate": "2026-06-15",
+        "deliveryDate": "2026-06-19",
+        "deliveryStatus": "delivered",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1003",
+    "name": "Priya Nair",
+    "email": "priya.nair@example.com",
+    "membershipTier": "premium",
+    "refundsLast90Days": 0,
+    "orders": [
+      {
+        "orderId": "ORD-8843",
+        "itemName": "Ceramic Cookware Set",
+        "category": "home",
+        "orderTotal": 3499,
+        "currency": "INR",
+        "orderDate": "2026-07-28",
+        "deliveryDate": "2026-08-01",
+        "deliveryStatus": "delivered",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1004",
+    "name": "Karthik Subramanian",
+    "email": "karthik.s@example.com",
+    "membershipTier": "standard",
+    "refundsLast90Days": 4,
+    "orders": [
+      {
+        "orderId": "ORD-8844",
+        "itemName": "Bluetooth Earbuds",
+        "category": "electronics",
+        "orderTotal": 1999,
+        "currency": "INR",
+        "orderDate": "2026-08-01",
+        "deliveryDate": "2026-08-04",
+        "deliveryStatus": "delivered",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1005",
+    "name": "Sneha Iyer",
+    "email": "sneha.iyer@example.com",
+    "membershipTier": "standard",
+    "refundsLast90Days": 0,
+    "orders": [
+      {
+        "orderId": "ORD-8845",
+        "itemName": "Clearance Winter Jacket",
+        "category": "apparel",
+        "orderTotal": 1499,
+        "currency": "INR",
+        "orderDate": "2026-07-10",
+        "deliveryDate": "2026-07-14",
+        "deliveryStatus": "delivered",
+        "finalSale": true
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1006",
+    "name": "Arjun Mehta",
+    "email": "arjun.mehta@example.com",
+    "membershipTier": "premium",
+    "refundsLast90Days": 1,
+    "orders": [
+      {
+        "orderId": "ORD-8846",
+        "itemName": "43-inch Smart TV",
+        "category": "electronics",
+        "orderTotal": 24999,
+        "currency": "INR",
+        "orderDate": "2026-06-01",
+        "deliveryDate": "2026-06-05",
+        "deliveryStatus": "delivered",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1007",
+    "name": "Divya Krishnan",
+    "email": "divya.k@example.com",
+    "membershipTier": "standard",
+    "refundsLast90Days": 0,
+    "orders": [
+      {
+        "orderId": "ORD-8847",
+        "itemName": "Yoga Mat",
+        "category": "sports",
+        "orderTotal": 899,
+        "currency": "INR",
+        "orderDate": "2026-08-05",
+        "deliveryDate": "2026-08-08",
+        "deliveryStatus": "in_transit",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1008",
+    "name": "Vikram Chauhan",
+    "email": "vikram.chauhan@example.com",
+    "membershipTier": "standard",
+    "refundsLast90Days": 2,
+    "orders": [
+      {
+        "orderId": "ORD-8848",
+        "itemName": "Gaming Mouse",
+        "category": "electronics",
+        "orderTotal": 1299,
+        "currency": "INR",
+        "orderDate": "2026-05-01",
+        "deliveryDate": "2026-05-05",
+        "deliveryStatus": "delivered",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1009",
+    "name": "Meera Pillai",
+    "email": "meera.pillai@example.com",
+    "membershipTier": "premium",
+    "refundsLast90Days": 0,
+    "orders": [
+      {
+        "orderId": "ORD-8849",
+        "itemName": "Skincare Gift Set",
+        "category": "beauty",
+        "orderTotal": 1899,
+        "currency": "INR",
+        "orderDate": "2026-08-02",
+        "deliveryDate": "2026-08-06",
+        "deliveryStatus": "delivered",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1010",
+    "name": "Aditya Kulkarni",
+    "email": "aditya.k@example.com",
+    "membershipTier": "standard",
+    "refundsLast90Days": 0,
+    "orders": [
+      {
+        "orderId": "ORD-8850",
+        "itemName": "₹500 Digital Gift Card",
+        "category": "gift_card",
+        "orderTotal": 500,
+        "currency": "INR",
+        "orderDate": "2026-08-01",
+        "deliveryDate": "2026-08-01",
+        "deliveryStatus": "delivered",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1011",
+    "name": "Ishaan Bhatt",
+    "email": "ishaan.bhatt@example.com",
+    "membershipTier": "standard",
+    "refundsLast90Days": 0,
+    "orders": [
+      {
+        "orderId": "ORD-8851",
+        "itemName": "Study Lamp",
+        "category": "home",
+        "orderTotal": 1199,
+        "currency": "INR",
+        "orderDate": "2026-05-10",
+        "deliveryDate": "2026-05-14",
+        "deliveryStatus": "delivered",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1012",
+    "name": "Kavya Reddy",
+    "email": "kavya.reddy@example.com",
+    "membershipTier": "premium",
+    "refundsLast90Days": 1,
+    "orders": [
+      {
+        "orderId": "ORD-8852",
+        "itemName": "Espresso Machine",
+        "category": "home",
+        "orderTotal": 8999,
+        "currency": "INR",
+        "orderDate": "2026-08-06",
+        "deliveryDate": "2026-08-09",
+        "deliveryStatus": "delivered",
+        "finalSale": false,
+        "reportedDamaged": true,
+        "damageReportedDate": "2026-08-10"
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1013",
+    "name": "Nikhil Joshi",
+    "email": "nikhil.joshi@example.com",
+    "membershipTier": "standard",
+    "refundsLast90Days": 0,
+    "orders": [
+      {
+        "orderId": "ORD-8853",
+        "itemName": "Laptop Backpack",
+        "category": "accessories",
+        "orderTotal": 1699,
+        "currency": "INR",
+        "orderDate": "2026-04-01",
+        "deliveryDate": "2026-04-05",
+        "deliveryStatus": "delivered",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1014",
+    "name": "Pooja Desai",
+    "email": "pooja.desai@example.com",
+    "membershipTier": "standard",
+    "refundsLast90Days": 0,
+    "orders": [
+      {
+        "orderId": "ORD-8854",
+        "itemName": "Air Fryer",
+        "category": "home",
+        "orderTotal": 5499,
+        "currency": "INR",
+        "orderDate": "2026-08-09",
+        "deliveryDate": "2026-08-12",
+        "deliveryStatus": "delivered",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerId": "CUST-1015",
+    "name": "Farhan Ali",
+    "email": "farhan.ali@example.com",
+    "membershipTier": "premium",
+    "refundsLast90Days": 0,
+    "orders": [
+      {
+        "orderId": "ORD-8855",
+        "itemName": "Noise Cancelling Headphones",
+        "category": "electronics",
+        "orderTotal": 6999,
+        "currency": "INR",
+        "orderDate": "2026-06-20",
+        "deliveryDate": "2026-06-24",
+        "deliveryStatus": "delivered",
+        "finalSale": false
+      }
+    ]
+  }
+]
